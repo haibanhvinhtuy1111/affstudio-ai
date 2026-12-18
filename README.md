@@ -29,14 +29,17 @@
 ## Cách đẩy lên Web 100% Miễn phí (KHÔNG cần thẻ tín dụng)
 
 ### Cách 1: Thuần Web trên Vercel / Cloudflare Pages (Nhanh nhất, chạy 24/7, 0đ)
-1. Vào [vercel.com/new](https://vercel.com/new) (hoặc Cloudflare Pages) và đăng nhập bằng **GitHub**.
-2. Chọn repository `affstudio-ai` → bấm **Deploy** (không cần cấu hình thêm, không đòi thẻ).
-3. Mở URL chạy ngay — dựng và xuất video trực tiếp bằng GPU trình duyệt!
+👉 **[Bấm để Deploy 1-Click lên Vercel (Miễn phí, không cần thẻ)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fhaibanhvinhtuy1111%2Faffstudio-ai)**
+
+1. Đăng nhập Vercel (hoặc Cloudflare Pages) bằng **GitHub**.
+2. Bấm **Create / Deploy** — sau ~40 giây là có ngay link web HTTPS chạy live!
+3. Dựng & xuất video 9:16 trực tiếp bằng GPU trình duyệt, **0đ server, không ngủ server**.
 
 ### Cách 2: Full Web + Backend FFmpeg & Giọng Việt Edge-TTS trên Render Free (0đ, không cần thẻ)
-1. Vào [dashboard.render.com](https://dashboard.render.com) → đăng nhập bằng **GitHub**.
-2. Chọn **New + → Blueprint** (hoặc **Web Service** với Runtime = **Docker**) và chọn repo `affstudio-ai`.
-3. Chọn gói **Free** → bấm **Deploy**. Sau ~3 phút sẽ có link web tích hợp đầy đủ **Edge-TTS tiếng Việt + FFmpeg MP4 + iOS Shortcut Webhook**!
+👉 **[Bấm để Deploy 1-Click lên Render Free (Kèm FFmpeg + Edge-TTS)](https://render.com/deploy?repo=https://github.com/haibanhvinhtuy1111/affstudio-ai)**
+
+1. Đăng nhập Render bằng **GitHub**, chọn gói **Free** → bấm **Apply / Deploy**.
+2. Sau ~3 phút bạn có ngay link web tích hợp đầy đủ **giọng đọc Neural tiếng Việt miễn phí (`Hoài My` / `Nam Minh`) + xuất MP4 H.264 FFmpeg + iOS Shortcut Webhook**!
 
 ### Cách 3: Chạy ngay trên máy tính cá nhân (Mạnh nhất, không giới hạn)
 ```bash
